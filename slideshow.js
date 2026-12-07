@@ -3,7 +3,9 @@
 const images = [
     {'id': '1', 'url': './IMG/promoção.pdf.png'},
     {'id': '2', 'url': './IMG/promoção 2.pdf.png'},
+    {'id': '3', 'url': './IMG/promoção.pdf.png'},
 ]
+
 
 const containerItems = document.querySelector('#container-items');
 
