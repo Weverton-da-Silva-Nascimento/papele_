@@ -1,0 +1,54 @@
+@media screen and (max-width: 780px){
+
+    header{
+        position: relative;   /* só no celular deixa de ser fixo */
+    }
+
+    .container-slide{
+        padding-top: 0;       /* tira o espaço do header fixo, só no celular */
+        height: auto;         /* opcional: evita faixa vazia embaixo do slide */
+        aspect-ratio: 2 / 1;  /* opcional: mantém a proporção das imagens */
+    }
+
+    .categorias,
+    .sobre{
+        scroll-margin-top: 0;
+    }
+
+    .header section nav{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .header section .logo{
+        padding-left: 0;
+        margin: 0;
+    }
+
+    .header section .logo h1{
+        margin: 0;
+        text-align: center;
+    }
+
+    .navbar1,
+    .navbar2{
+        display: none;
+    }
+    @media (max-width: 900px) {
+    .beneficios {
+        grid-template-columns: minmax(0, 1fr);   /* 1 coluna, um benefício embaixo do outro */
+        padding: 2.4rem 2rem;
+        gap: 2.4rem;
+    }
+
+    .beneficio > div {
+        min-width: 0;                  /* permite o texto quebrar linha */
+    }
+
+    .beneficio strong,
+    .beneficio span {
+        overflow-wrap: anywhere;       /* quebra palavras longas se precisar */
+    }
+}
+}

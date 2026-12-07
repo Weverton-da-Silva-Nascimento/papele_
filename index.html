@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+    <title>Papelê</title>
+</head>
+
+<body>
+    <header class="header">
+        <section>
+            <nav>
+                <div class="logo">
+                    <h1>Papelê</h1>
+                </div>
+
+                <div class="navbar1">
+                    <a href="#home">Home</a>
+                    <a href="#categorias">Catálogo</a>
+                    <a href="#sobre">Sobre Nós</a>
+                    <a href="#">Fale Conosco</a>
+                    <div class="animation start-home"></div>
+                </div>
+                <div class="navbar2">
+                    <a href="#"><img width="30" height="30"
+                            src="https://img.icons8.com/ios-filled/50/ffffff/whatsapp--v1.png" alt="whatsapp--v1" /></a>
+                    <a href=""><img width="30" height="30"
+                            src="https://img.icons8.com/ios-filled/50/ffffff/instagram-new--v1.png"
+                            alt="instagram-new--v1" /></a>
+                    <a href="#"><img width="30" height="30"
+                            src="https://img.icons8.com/ios-filled/50/ffffff/twitter.png" alt="twitter" /></a>
+                </div>
+            </nav>
+        </section>
+    </header>
+
+    <div class="container-slide" id="home">
+        <div class="action-button" id="previous">&laquo;</div>
+        <div class="container-items" id="container-items"></div>
+        <div class="action-button" id="next">&raquo;</div>
+    </div>
+
+    <section class="beneficios">
+        <div class="beneficio">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M3 6h11v9H3zM14 9h4l3 3v3h-7zM7 18.5a1.5 1.5 0 1 0 0 .01M17 18.5a1.5 1.5 0 1 0 0 .01" />
+            </svg>
+            <div>
+                <strong>Enviamos para todo o Brasil</strong>
+                <span>Frete calculado no WhatsApp</span>
+            </div>
+        </div>
+        <div class="beneficio">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 3l4.5 4.5L12 12 7.5 7.5zM12 12l4.5 4.5L12 21l-4.5-4.5zM3 12l4.5-4.5M21 12l-4.5 4.5" />
+            </svg>
+            <div>
+                <strong>Pague no Pix</strong>
+                <span>Rápido e sem complicação</span>
+            </div>
+        </div>
+        <div class="beneficio">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                    d="M4 9h16v4H4zM5 13h14v8H5zM12 9v12M12 9c-1-4-5-4-5-1.5S10 9 12 9zM12 9c1-4 5-4 5-1.5S14 9 12 9z" />
+            </svg>
+            <div>
+                <strong>Embalagem com carinho</strong>
+                <span>Cada pedido é montado à mão</span>
+            </div>
+        </div>
+        <div class="beneficio">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 5h16v11H9l-5 4z" />
+            </svg>
+            <div>
+                <strong>Atendimento pelo WhatsApp</strong>
+                <span>Tire dúvidas antes de comprar</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- CATEGORIAS -->
+    <section class="categorias" id="categorias">
+        <h2>O que você procura?</h2>
+        <p class="categorias-sub">Escolha uma categoria e veja os produtos.</p>
+
+        <div class="categorias-grid">
+            <a href="#" class="categoria cat-cadernos" style="--img: url('./IMG/cadernos.jpg')">
+                <span>Cadernos</span>
+            </a>
+            <a href="#" class="categoria cat-cadernos" style="--img: url('./IMG/cadernodemorango.jpg')">
+                <span>Caderno De Morango</span>
+            </a>
+            <a href="#" class="categoria cat-cadernos" style="--img: url('./IMG/Agenda.jpg')">
+                <span>Agenda</span>
+            </a>
+            <a href="#" class="categoria cat-washi" style="--img: url('./IMG/fitasDuplaface.jpg')">
+                <span>Fitas coloridas</span>
+            </a>
+            <a href="#" class="categoria cat-adesivos" style="--img: url('./IMG/adesivos.jpg')">
+                <span>Adesivos MaoMao</span>
+            </a>
+            <a href="#" class="categoria cat-adesivos" style="--img: url('./IMG/adesivos2.jpg')">
+                <span>Adesivos Boku No Hero</span>
+            </a>
+            <a href="#" class="categoria cat-canetas" style="--img: url('./IMG/canetas.jpg')">
+                <span>Canetas Coloridas</span>
+            </a>
+            <a href="#" class="categoria cat-canetas" style="--img: url('./IMG/marcatexto.jpg')">
+                <span>Marca-Textos Fofinho</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- SOBRE NÓS -->
+    <section class="sobre" id="sobre">
+        <div class="sobre-foto">
+            <img src="./IMG/meninaEstudando.jpg.jpeg" alt="Papelê: papelaria fofa e personalizada"
+                onerror="this.remove()">
+        </div>
+
+        <div class="sobre-texto">
+            <h2>Quem somos nós?</h2>
+            <p>A Papelê é uma marca jovem, criativa, delicada e acessível. Nosso objetivo é deixar a rotina das pessoas
+                mais organizada e divertida, com produtos de papelaria personalizados.</p>
+            <p>Valorizamos a individualidade de cada cliente e o prazer de transformar pequenas ideias em algo especial.
+            </p>
+
+            <ul class="sobre-valores">
+                <li><strong>Criatividade</strong> em cada detalhe dos produtos</li>
+                <li><strong>Carinho</strong> no atendimento e na embalagem</li>
+                <li><strong>Simplicidade</strong> para comprar e para usar</li>
+            </ul>
+
+            <a href="#" class="sobre-botao">Fale com a gente</a>
+        </div>
+    </section>
+    <footer>
+        <div class="rodape">
+            <h2> Papelê</h2>
+            <b>© Todos os Direitos Reservados</b>
+        </div>
+    </footer>
+    <script src="./slideshow.js"></script>
+</body>
+
+</html>

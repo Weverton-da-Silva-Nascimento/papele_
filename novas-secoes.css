@@ -1,0 +1,132 @@
+/* ===== Cole este bloco no FINAL do seu style.css ===== */
+
+.beneficios,
+.categorias {
+    text-transform: none;
+}
+
+/* ---------- Faixa de benefícios ---------- */
+.beneficios {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+    padding: 2.4rem 4rem;
+    background-color: var(--verde-escuro);
+    color: #fff;
+}
+
+.beneficio {
+    display: flex;
+    align-items: center;
+    gap: 1.4rem;
+}
+
+.beneficio svg {
+    flex: none;
+    width: 3.6rem;
+    height: 3.6rem;
+    fill: none;
+    stroke: #fce8c3;
+    stroke-width: 1.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.beneficio strong {
+    display: block;
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 1.5rem;
+}
+
+.beneficio span {
+    display: block;
+    font-family: "Poppins", sans-serif;
+    font-weight: 300;
+    font-size: 1.3rem;
+    opacity: 0.85;
+}
+
+/* ---------- Categorias ---------- */
+.categorias {
+    padding: 7rem 4rem 8rem;
+    max-width: 130rem;
+    margin: 0 auto;
+    scroll-margin-top: 88px;
+}
+
+.categorias h2 {
+    font-family: "Playwrite FR Trad", cursive;
+    font-weight: 300;
+    font-size: 3.6rem;
+    color: #fce8c3;
+}
+
+.categorias-sub {
+    margin: 1rem 0 4rem;
+    font-family: "Poppins", sans-serif;
+    font-size: 1.6rem;
+    color: #fff;
+}
+
+.categorias-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+}
+
+.categoria {
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    aspect-ratio: 4 / 5;
+    overflow: hidden;
+    border-radius: 2rem;
+    background-color: var(--cor);
+    background-image: var(--img);
+    background-size: cover;
+    background-position: center;
+    transition: transform 0.3s ease;
+}
+
+.categoria::before {              /* degradê para o texto ficar legível sobre foto */
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(51, 77, 64, 0.75), transparent 55%);
+}
+
+.categoria span {
+    position: relative;
+    padding: 2rem;
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 2rem;
+    color: #fff;
+}
+
+.categoria:hover,
+.categoria:focus-visible {
+    transform: translateY(-6px);
+}
+
+.categoria:focus-visible {
+    outline: 3px solid #fce8c3;
+    outline-offset: 3px;
+}
+
+.cat-cadernos { --cor: #c9a7b8; }
+.cat-adesivos { --cor: #8fa3b8; }
+.cat-canetas  { --cor: #476c5a; }
+.cat-washi    { --cor: #d9b48f; }
+
+/* ---------- Celular e tablet ---------- */
+@media (max-width: 900px) {
+    .beneficios { grid-template-columns: repeat(2, 1fr); padding: 2.4rem 2rem; }
+    .categorias { padding: 5rem 2rem 6rem; }
+    .categorias-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .categoria { transition: none; }
+}
