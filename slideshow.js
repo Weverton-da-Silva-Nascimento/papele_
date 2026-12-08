@@ -1,8 +1,8 @@
 'use strict';
 
 const images = [
-    {'id': '1', 'url': './IMG/Promoção.pdf.png'},
-    {'id': '2', 'url': './IMG/promoção 2.pdf.png'},
+    {'id': '1', 'url': './IMG/promocao1.png'},
+    {'id': '2', 'url': './IMG/promocao2.png'},
 ]
 
 const containerItems = document.querySelector('#container-items');
